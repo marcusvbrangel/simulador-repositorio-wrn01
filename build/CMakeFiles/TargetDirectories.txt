@@ -1,0 +1,5 @@
+/home/base/Downloads/meu_projeto_qt_completo_v2/build/CMakeFiles/simulador_reservatorio.dir
+/home/base/Downloads/meu_projeto_qt_completo_v2/build/CMakeFiles/edit_cache.dir
+/home/base/Downloads/meu_projeto_qt_completo_v2/build/CMakeFiles/rebuild_cache.dir
+/home/base/Downloads/meu_projeto_qt_completo_v2/build/CMakeFiles/simulador_reservatorio_autogen_timestamp_deps.dir
+/home/base/Downloads/meu_projeto_qt_completo_v2/build/CMakeFiles/simulador_reservatorio_autogen.dir
