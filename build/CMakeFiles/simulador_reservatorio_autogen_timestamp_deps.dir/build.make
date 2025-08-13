@@ -66,10 +66,10 @@ include CMakeFiles/simulador_reservatorio_autogen_timestamp_deps.dir/compiler_de
 # Include the progress variables for this target.
 include CMakeFiles/simulador_reservatorio_autogen_timestamp_deps.dir/progress.make
 
-CMakeFiles/simulador_reservatorio_autogen_timestamp_deps: /usr/lib/qt6/libexec/moc
-CMakeFiles/simulador_reservatorio_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
-CMakeFiles/simulador_reservatorio_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
 CMakeFiles/simulador_reservatorio_autogen_timestamp_deps: /usr/lib/qt6/libexec/uic
+CMakeFiles/simulador_reservatorio_autogen_timestamp_deps: /usr/lib/qt6/libexec/moc
+CMakeFiles/simulador_reservatorio_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
+CMakeFiles/simulador_reservatorio_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Charts.so.6.4.2
 
 simulador_reservatorio_autogen_timestamp_deps: CMakeFiles/simulador_reservatorio_autogen_timestamp_deps
 simulador_reservatorio_autogen_timestamp_deps: CMakeFiles/simulador_reservatorio_autogen_timestamp_deps.dir/build.make

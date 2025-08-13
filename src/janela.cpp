@@ -2,35 +2,38 @@
 #include "formwindow.h"
 #include <QPushButton>
 #include <QVBoxLayout>
+#include <QHBoxLayout>
 #include <QMenuBar>
 #include <QMenu>
+#include <QAction>
 #include <QWidget>
 
 Janela::Janela(QWidget *parent) : QMainWindow(parent) {
-    setWindowTitle("Exemplo Qt + CMake 🖥️");
+    setWindowTitle("Simulador de Reservatório");
+    // largura / altura
+    // resize(600, 200);
+    setFixedSize(1100, 900);
 
     QWidget *centralWidget = new QWidget(this);
-    QVBoxLayout *layout = new QVBoxLayout(centralWidget);
+    auto *layout = new QVBoxLayout(centralWidget);
 
-    QPushButton *botao = new QPushButton("Abrir Formulário", this);
-    layout->addWidget(botao);
+    // Layout horizontal para posicionar botão à esquerda no topo
+    auto *topLayout = new QHBoxLayout();
+    auto *botao = new QPushButton("Abrir Formulário", this);
+    botao->setFixedWidth(144); // Aumentado em 20% (120 + 20% = 144)
+    topLayout->addWidget(botao);
+    topLayout->addStretch(); // Empurra o botão para a esquerda
+    
+    layout->addLayout(topLayout);
+    layout->addStretch(); // Empurra todo o conteúdo para o topo
 
-    connect(botao, &QPushButton::clicked, this, []() {
-        auto *form = new FormWindow();
+    // Abre o formulário; usa 'this' como pai e libera memória ao fechar
+    connect(botao, &QPushButton::clicked, this, [this]() {
+        auto *form = new FormWindow(this);
+        form->setAttribute(Qt::WA_DeleteOnClose, true);
         form->show();
     });
 
     centralWidget->setLayout(layout);
     setCentralWidget(centralWidget);
-
-    criarMenu();
-}
-
-void Janela::criarMenu() {
-    QMenu *menuArquivo = menuBar()->addMenu("Arquivo");
-
-    QAction *acaoSair = new QAction("Sair", this);
-    connect(acaoSair, &QAction::triggered, this, &QMainWindow::close);
-
-    menuArquivo->addAction(acaoSair);
 }

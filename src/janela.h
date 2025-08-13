@@ -4,8 +4,5 @@
 class Janela : public QMainWindow {
     Q_OBJECT
 public:
-    Janela(QWidget *parent = nullptr);
-
-private:
-    void criarMenu();
+    explicit Janela(QWidget *parent = nullptr);
 };

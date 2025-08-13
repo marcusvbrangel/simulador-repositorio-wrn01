@@ -1,0 +1,22 @@
+=== TESTING FRAMEWORK REMOVAL AND FULL BUILD TEST ===
+ter 12 ago 2025 20:25:29 -03
+Cleaned build artifacts
+CMake configuration completed successfully
+Build completed successfully
+Executable check completed
+	linux-vdso.so.1 (0x00007e9696bc9000)
+	libQt6Charts.so.6 => /lib/x86_64-linux-gnu/libQt6Charts.so.6 (0x00007e9696800000)
+	libQt6Widgets.so.6 => /lib/x86_64-linux-gnu/libQt6Widgets.so.6 (0x00007e9696000000)
+	libQt6Core.so.6 => /lib/x86_64-linux-gnu/libQt6Core.so.6 (0x00007e9695a00000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007e9695600000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007e9696abc000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007e9696a8c000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007e9695200000)
+	libQt6OpenGLWidgets.so.6 => /lib/x86_64-linux-gnu/libQt6OpenGLWidgets.so.6 (0x00007e9696a7e000)
+	libQt6OpenGL.so.6 => /lib/x86_64-linux-gnu/libQt6OpenGL.so.6 (0x00007e9696763000)
+Dependency check completed
+Attempting execution test...
+Execution test exit code: 124
+Checking for test-related commands in build...
+Build size and final status:
+-rwxrwxr-x 1 base base 68K ago 12 20:23 simulador_reservatorio

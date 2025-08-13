@@ -1,87 +1,37 @@
-
-#--------------------------------------------------------------------------------------
-
-#cmake_minimum_required(VERSION 3.16)
-#
-#project(SimuladorReservatorioQt LANGUAGES CXX)
-#
-#set(CMAKE_CXX_STANDARD 17)
-#set(CMAKE_CXX_STANDARD_REQUIRED ON)
-#
-#find_package(Qt6 COMPONENTS Core Widgets REQUIRED)
-#
-#add_executable(simulador_reservatorio
-#        src/main.cpp
-#        src/formwindow.cpp
-#        src/formwindow.h
-#)
-#
-#target_link_libraries(simulador_reservatorio PRIVATE Qt6::Core Qt6::Widgets)
-
-
-
-#--------------------------------------------------------------------------------------
-
-#
-#cmake_minimum_required(VERSION 3.16)
-#
-#project(SimuladorReservatorioQt LANGUAGES CXX)
-#
-#set(CMAKE_CXX_STANDARD 17)
-#set(CMAKE_CXX_STANDARD_REQUIRED ON)
-#
-## Habilita as automações do Qt/CMake para gerar o MOC (necessário para Q_OBJECT)
-#set(CMAKE_AUTOMOC ON)
-#set(CMAKE_AUTOUIC ON)
-#set(CMAKE_AUTORCC ON)
-#
-#find_package(Qt6 COMPONENTS Core Widgets REQUIRED)
-#
-#add_executable(simulador_reservatorio
-#        src/main.cpp
-#        src/formwindow.cpp
-#        src/formwindow.h
-#)
-#
-#target_link_libraries(simulador_reservatorio PRIVATE Qt6::Core Qt6::Widgets)
-#
-
-
-#--------------------------------------------------------------------------------------
-
-cmake_minimum_required(VERSION 3.16)
-
-project(SimuladorReservatorioQt LANGUAGES CXX)
+cmake_minimum_required(VERSION 3.10)
+project(MeuProjetoQt VERSION 1.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# Habilita AUTOMOC/AUTOUIC/AUTORCC (necessário para classes com Q_OBJECT)
+# Disable testing frameworks
+set(BUILD_TESTING OFF)
+set(CMAKE_DISABLE_TESTING ON)
+
+# Habilita MOC/UIC automáticos
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTOUIC ON)
-set(CMAKE_AUTORCC ON)
 
-find_package(Qt6 COMPONENTS Core Widgets REQUIRED)
+# Detecta Qt6 primeiro; se não, Qt5
+find_package(Qt6 COMPONENTS Widgets Charts QUIET)
+if(Qt6_FOUND)
+    set(QT_LIBS Qt6::Widgets Qt6::Charts)
+else()
+    find_package(Qt5 COMPONENTS Widgets Charts REQUIRED)
+    set(QT_LIBS Qt5::Widgets Qt5::Charts)
+endif()
 
-add_executable(simulador_reservatorio
+# Fontes
+set(SOURCES
         src/main.cpp
-        src/formwindow.cpp
-        src/formwindow.h
         src/janela.cpp
-        src/janela.h
+        src/formwindow.cpp
 )
 
-target_link_libraries(simulador_reservatorio PRIVATE Qt6::Core Qt6::Widgets)
+set(HEADERS
+        src/janela.h
+        src/formwindow.h
+)
 
-
-
-
-
-
-
-
-
-
-
-
-
+add_executable(simulador_reservatorio ${SOURCES} ${HEADERS})
+target_link_libraries(simulador_reservatorio ${QT_LIBS})

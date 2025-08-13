@@ -104,24 +104,10 @@ CMakeFiles/simulador_reservatorio.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/simulador_reservatorio.dir/src/main.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/base/Downloads/meu_projeto_qt_completo_v2/src/main.cpp -o CMakeFiles/simulador_reservatorio.dir/src/main.cpp.s
 
-CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o: CMakeFiles/simulador_reservatorio.dir/flags.make
-CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o: /home/base/Downloads/meu_projeto_qt_completo_v2/src/formwindow.cpp
-CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o: CMakeFiles/simulador_reservatorio.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/base/Downloads/meu_projeto_qt_completo_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o -MF CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o.d -o CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o -c /home/base/Downloads/meu_projeto_qt_completo_v2/src/formwindow.cpp
-
-CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/base/Downloads/meu_projeto_qt_completo_v2/src/formwindow.cpp > CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.i
-
-CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/base/Downloads/meu_projeto_qt_completo_v2/src/formwindow.cpp -o CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.s
-
 CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.o: CMakeFiles/simulador_reservatorio.dir/flags.make
 CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.o: /home/base/Downloads/meu_projeto_qt_completo_v2/src/janela.cpp
 CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.o: CMakeFiles/simulador_reservatorio.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/base/Downloads/meu_projeto_qt_completo_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/base/Downloads/meu_projeto_qt_completo_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.o -MF CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.o.d -o CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.o -c /home/base/Downloads/meu_projeto_qt_completo_v2/src/janela.cpp
 
 CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.i: cmake_force
@@ -132,22 +118,39 @@ CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/base/Downloads/meu_projeto_qt_completo_v2/src/janela.cpp -o CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.s
 
+CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o: CMakeFiles/simulador_reservatorio.dir/flags.make
+CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o: /home/base/Downloads/meu_projeto_qt_completo_v2/src/formwindow.cpp
+CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o: CMakeFiles/simulador_reservatorio.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/base/Downloads/meu_projeto_qt_completo_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o -MF CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o.d -o CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o -c /home/base/Downloads/meu_projeto_qt_completo_v2/src/formwindow.cpp
+
+CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/base/Downloads/meu_projeto_qt_completo_v2/src/formwindow.cpp > CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.i
+
+CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/base/Downloads/meu_projeto_qt_completo_v2/src/formwindow.cpp -o CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.s
+
 # Object files for target simulador_reservatorio
 simulador_reservatorio_OBJECTS = \
 "CMakeFiles/simulador_reservatorio.dir/simulador_reservatorio_autogen/mocs_compilation.cpp.o" \
 "CMakeFiles/simulador_reservatorio.dir/src/main.cpp.o" \
-"CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o" \
-"CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.o"
+"CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.o" \
+"CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o"
 
 # External object files for target simulador_reservatorio
 simulador_reservatorio_EXTERNAL_OBJECTS =
 
 simulador_reservatorio: CMakeFiles/simulador_reservatorio.dir/simulador_reservatorio_autogen/mocs_compilation.cpp.o
 simulador_reservatorio: CMakeFiles/simulador_reservatorio.dir/src/main.cpp.o
-simulador_reservatorio: CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o
 simulador_reservatorio: CMakeFiles/simulador_reservatorio.dir/src/janela.cpp.o
+simulador_reservatorio: CMakeFiles/simulador_reservatorio.dir/src/formwindow.cpp.o
 simulador_reservatorio: CMakeFiles/simulador_reservatorio.dir/build.make
+simulador_reservatorio: /usr/lib/x86_64-linux-gnu/libQt6Charts.so.6.4.2
+simulador_reservatorio: /usr/lib/x86_64-linux-gnu/libQt6OpenGLWidgets.so.6.4.2
 simulador_reservatorio: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
+simulador_reservatorio: /usr/lib/x86_64-linux-gnu/libQt6OpenGL.so.6.4.2
 simulador_reservatorio: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
 simulador_reservatorio: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
 simulador_reservatorio: /usr/lib/x86_64-linux-gnu/libGLX.so

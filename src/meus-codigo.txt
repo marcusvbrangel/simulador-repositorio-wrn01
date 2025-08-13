@@ -20,14 +20,42 @@ cmake --build .
 
 ------------------------------------------
 
+clear
+cmake ..
+cmake --build .
+./simulador_reservatorio
 
 
 ------------------------------------------
 
 
+**evite erros recorrentes**
+* sempre antes de voce me apresentar o resultado dizendo que esta pronto;
+* faça o build, compile, execute e avalie os logs e resultados;
+* salve o contexto;
+* ajustes e novas feature, salve no arquivo CLAUDE.md;
+* para nao repetir erros recorrentes, salve as dificuldades e aprendizados, no arquivo DIFICULDADES-ERROS.md
+
+**ATENÇÃO**
+nao quero framework de teste autmotizado neste projeto...
+pois ele sao burocrativos, falham demais e gastam uma quantidade
+enorme de tokens. desinstale qualquer framework de testes.
+
 
 ------------------------------------------
 
+nao quero framework de teste autmotizado neste projeto...
+pois ele sao burocrativos, falham demais e gastam uma quantidae
+enorme de tokens. desinstale qualquer framework de testes.
+
+------------------------------------------
+
+ajustes: vamos criar um plano para novos ajustes:    * a janela principal esta muito pequena,
+   precisa aumentar mais;  * a area de resultado, esta muito pequena e sendo escondida, aumente a
+   area vertical;  * na area de titulo da janela, coloque o titulo: Simulador de Reservatório;  *
+   dentro do formulario, no topo, coloque a descrição: Calculo da estimativa do OOIP (Oil
+   Originally In Place — volume original de óleo no reservatório) por um balanço volumétrico
+   simples
 
 
 ------------------------------------------

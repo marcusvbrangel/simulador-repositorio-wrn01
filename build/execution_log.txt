@@ -1,0 +1,82 @@
+=== TESTING APPLICATION EXECUTION ===
+ter 12 ago 2025 19:58:01 -03
+Testing if application starts without errors...
+Exit code: 124
+Checking display environment...
+DISPLAY=:0
+XDG_SESSION_TYPE=wayland
+Testing with QT_QPA_PLATFORM=xcb...
+XCB Exit code: 124
+Testing application help/version...
+=== BUILD VERIFICATION ===
+	linux-vdso.so.1 (0x00007473785a2000)
+	libQt6Charts.so.6 => /lib/x86_64-linux-gnu/libQt6Charts.so.6 (0x0000747378200000)
+	libQt6Widgets.so.6 => /lib/x86_64-linux-gnu/libQt6Widgets.so.6 (0x0000747377a00000)
+	libQt6Gui.so.6 => /lib/x86_64-linux-gnu/libQt6Gui.so.6 (0x0000747377200000)
+	libQt6Core.so.6 => /lib/x86_64-linux-gnu/libQt6Core.so.6 (0x0000747376c00000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x0000747376800000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x0000747378493000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x0000747378465000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x0000747376400000)
+	libQt6OpenGLWidgets.so.6 => /lib/x86_64-linux-gnu/libQt6OpenGLWidgets.so.6 (0x0000747378457000)
+	libQt6OpenGL.so.6 => /lib/x86_64-linux-gnu/libQt6OpenGL.so.6 (0x0000747378163000)
+	libEGL.so.1 => /lib/x86_64-linux-gnu/libEGL.so.1 (0x0000747378443000)
+	libfontconfig.so.1 => /lib/x86_64-linux-gnu/libfontconfig.so.1 (0x00007473779af000)
+	libX11.so.6 => /lib/x86_64-linux-gnu/libX11.so.6 (0x0000747376ac3000)
+	libglib-2.0.so.0 => /lib/x86_64-linux-gnu/libglib-2.0.so.0 (0x00007473766b7000)
+	libQt6DBus.so.6 => /lib/x86_64-linux-gnu/libQt6DBus.so.6 (0x000074737714b000)
+	libxkbcommon.so.0 => /lib/x86_64-linux-gnu/libxkbcommon.so.0 (0x0000747377966000)
+	libGLX.so.0 => /lib/x86_64-linux-gnu/libGLX.so.0 (0x0000747377933000)
+	libOpenGL.so.0 => /lib/x86_64-linux-gnu/libOpenGL.so.0 (0x0000747378138000)
+	libpng16.so.16 => /lib/x86_64-linux-gnu/libpng16.so.16 (0x0000747377113000)
+	libharfbuzz.so.0 => /lib/x86_64-linux-gnu/libharfbuzz.so.0 (0x00007473762f3000)
+	libmd4c.so.0 => /lib/x86_64-linux-gnu/libmd4c.so.0 (0x000074737842f000)
+	libfreetype.so.6 => /lib/x86_64-linux-gnu/libfreetype.so.6 (0x0000747376227000)
+	libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x0000747376aa7000)
+	libicui18n.so.74 => /lib/x86_64-linux-gnu/libicui18n.so.74 (0x0000747375e00000)
+	libicuuc.so.74 => /lib/x86_64-linux-gnu/libicuuc.so.74 (0x0000747375a00000)
+	libdouble-conversion.so.3 => /lib/x86_64-linux-gnu/libdouble-conversion.so.3 (0x0000747376a92000)
+	libb2.so.1 => /lib/x86_64-linux-gnu/libb2.so.1 (0x0000747376699000)
+	libpcre2-16.so.0 => /lib/x86_64-linux-gnu/libpcre2-16.so.0 (0x000074737619b000)
+	libzstd.so.1 => /lib/x86_64-linux-gnu/libzstd.so.1 (0x0000747375d46000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007473785a4000)
+	libGLdispatch.so.0 => /lib/x86_64-linux-gnu/libGLdispatch.so.0 (0x0000747375c8e000)
+	libexpat.so.1 => /lib/x86_64-linux-gnu/libexpat.so.1 (0x000074737666d000)
+	libxcb.so.1 => /lib/x86_64-linux-gnu/libxcb.so.1 (0x0000747376644000)
+	libpcre2-8.so.0 => /lib/x86_64-linux-gnu/libpcre2-8.so.0 (0x0000747375966000)
+	libdbus-1.so.3 => /lib/x86_64-linux-gnu/libdbus-1.so.3 (0x0000747375c3f000)
+	libgraphite2.so.3 => /lib/x86_64-linux-gnu/libgraphite2.so.3 (0x000074737661e000)
+	libbz2.so.1.0 => /lib/x86_64-linux-gnu/libbz2.so.1.0 (0x0000747376a7e000)
+	libbrotlidec.so.1 => /lib/x86_64-linux-gnu/libbrotlidec.so.1 (0x000074737618d000)
+	libicudata.so.74 => /lib/x86_64-linux-gnu/libicudata.so.74 (0x0000747373c00000)
+	libgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1 (0x0000747373baa000)
+	libXau.so.6 => /lib/x86_64-linux-gnu/libXau.so.6 (0x0000747378421000)
+	libXdmcp.so.6 => /lib/x86_64-linux-gnu/libXdmcp.so.6 (0x0000747376616000)
+	libsystemd.so.0 => /lib/x86_64-linux-gnu/libsystemd.so.0 (0x0000747373aca000)
+	libbrotlicommon.so.1 => /lib/x86_64-linux-gnu/libbrotlicommon.so.1 (0x000074737616a000)
+	libbsd.so.0 => /lib/x86_64-linux-gnu/libbsd.so.0 (0x0000747376154000)
+	libcap.so.2 => /lib/x86_64-linux-gnu/libcap.so.2 (0x0000747375c32000)
+	libgcrypt.so.20 => /lib/x86_64-linux-gnu/libgcrypt.so.20 (0x0000747373982000)
+	liblz4.so.1 => /lib/x86_64-linux-gnu/liblz4.so.1 (0x0000747375c10000)
+	liblzma.so.5 => /lib/x86_64-linux-gnu/liblzma.so.5 (0x0000747373950000)
+	libmd.so.0 => /lib/x86_64-linux-gnu/libmd.so.0 (0x0000747373941000)
+	libgpg-error.so.0 => /lib/x86_64-linux-gnu/libgpg-error.so.0 (0x000074737391c000)
+=== TESTING WINDOW SIZES ===
+Main window: 600x200 (fixed)
+Form window: 1100x900
+=== SCROLLBAR IMPLEMENTATION COMPLETE ===
+QScrollArea added with vertical scrollbar
+Window resizable content with scroll support
+Exit code: 0
+=== AJUSTE LARGURA CAIXAS DE TEXTO ===
+ter 12 ago 2025 20:30:00 -03
+Build completo sucessful
+Executable: 68,760 bytes
+Dependências Qt6 verificadas
+Execução: timeout (esperado em ambiente headless)
+=== AJUSTE LARGURA BOTÃO SIMULAR ===
+ter 12 ago 2025 20:37:00 -03
+Build completo sucessful
+Executable: 68,760 bytes (mantido)
+Botão Simular: setMaximumWidth(120) aplicado
+Execução: timeout (esperado em ambiente headless)

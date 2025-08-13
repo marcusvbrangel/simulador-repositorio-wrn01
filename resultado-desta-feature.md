@@ -1,14 +1,25 @@
 
-Resultado
+------------------------------------------------------------------
 
-    Janela principal com botão "Abrir Formulário"
+Proposta:
 
-    Ao clicar, abre nova janela com:
+Vamos evoluir para que o botão "Simular" faça cálculos e mostre resultados + gere um gráfico real usando Qt Charts.
 
-        Campos de entrada para porosidade, permeabilidade, área, espessura, etc.
 
-        Botão "Simular"
+------------------------------------------------------------------
 
-        Área para resultados
 
-        Área branca reservada para gráficos
+Como funciona agora
+
+    O botão "Simular" pega os valores de entrada e calcula declínio exponencial de produção por 10 anos.
+
+    Exibe os resultados em tabela no campo de texto.
+
+    Mostra um gráfico de linha interativo com Qt Charts.
+
+
+------------------------------------------------------------------
+
+Resultado:
+
+
