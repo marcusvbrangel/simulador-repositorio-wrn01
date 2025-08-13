@@ -50,12 +50,7 @@ enorme de tokens. desinstale qualquer framework de testes.
 
 ------------------------------------------
 
-ajustes: vamos criar um plano para novos ajustes:    * a janela principal esta muito pequena,
-   precisa aumentar mais;  * a area de resultado, esta muito pequena e sendo escondida, aumente a
-   area vertical;  * na area de titulo da janela, coloque o titulo: Simulador de Reservatório;  *
-   dentro do formulario, no topo, coloque a descrição: Calculo da estimativa do OOIP (Oil
-   Originally In Place — volume original de óleo no reservatório) por um balanço volumétrico
-   simples
+
 
 
 ------------------------------------------
