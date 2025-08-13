@@ -3,6 +3,7 @@
 #include <QLineEdit>
 #include <QTextEdit>
 #include <QFrame>
+#include <QComboBox>
 #include <QtGlobal>
 #include <QtCharts/QChartView>
 
@@ -16,9 +17,18 @@ public:
 private slots:
     void simular();
     void limpar();
+    void onTipoDeclinioChanged();
+    void salvarGraficoPNG();
+    void exportarGraficoPDF();
 
 private:
-    // Campos
+    enum TipoDeclinio {
+        EXPONENCIAL = 0,
+        HIPERBOLICO = 1,
+        HARMONICO = 2
+    };
+    
+    // Campos originais
     QLineEdit *txtPorosidade;
     QLineEdit *txtPermeabilidade;
     QLineEdit *txtArea;
@@ -27,7 +37,16 @@ private:
     QLineEdit *txtSaturacaoAgua;
     QLineEdit *txtVazaoInicial;
     QLineEdit *txtFatorDeclinio;
+    
+    // Novos campos para multi-declínio
+    QComboBox *cmbTipoDeclinio;
+    QLineEdit *txtParametroB;
 
     QTextEdit *txtResultados;
     QChartView *chartView;
+    
+    // Métodos auxiliares para cálculo
+    double calcularDeclinioExponencial(double qi, double Di, double t);
+    double calcularDeclinioHiperbolico(double qi, double Di, double b, double t);
+    double calcularDeclinioHarmonico(double qi, double Di, double t);
 };

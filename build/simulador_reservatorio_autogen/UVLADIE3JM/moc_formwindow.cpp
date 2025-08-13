@@ -27,11 +27,14 @@ QT_WARNING_PUSH
 QT_WARNING_DISABLE_DEPRECATED
 namespace {
 struct qt_meta_stringdata_FormWindow_t {
-    uint offsetsAndSizes[8];
+    uint offsetsAndSizes[14];
     char stringdata0[11];
     char stringdata1[8];
     char stringdata2[1];
     char stringdata3[7];
+    char stringdata4[22];
+    char stringdata5[17];
+    char stringdata6[19];
 };
 #define QT_MOC_LITERAL(ofs, len) \
     uint(sizeof(qt_meta_stringdata_FormWindow_t::offsetsAndSizes) + ofs), len 
@@ -40,12 +43,18 @@ Q_CONSTINIT static const qt_meta_stringdata_FormWindow_t qt_meta_stringdata_Form
         QT_MOC_LITERAL(0, 10),  // "FormWindow"
         QT_MOC_LITERAL(11, 7),  // "simular"
         QT_MOC_LITERAL(19, 0),  // ""
-        QT_MOC_LITERAL(20, 6)   // "limpar"
+        QT_MOC_LITERAL(20, 6),  // "limpar"
+        QT_MOC_LITERAL(27, 21),  // "onTipoDeclinioChanged"
+        QT_MOC_LITERAL(49, 16),  // "salvarGraficoPNG"
+        QT_MOC_LITERAL(66, 18)   // "exportarGraficoPDF"
     },
     "FormWindow",
     "simular",
     "",
-    "limpar"
+    "limpar",
+    "onTipoDeclinioChanged",
+    "salvarGraficoPNG",
+    "exportarGraficoPDF"
 };
 #undef QT_MOC_LITERAL
 } // unnamed namespace
@@ -56,7 +65,7 @@ Q_CONSTINIT static const uint qt_meta_data_FormWindow[] = {
       10,       // revision
        0,       // classname
        0,    0, // classinfo
-       2,   14, // methods
+       5,   14, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
@@ -64,10 +73,16 @@ Q_CONSTINIT static const uint qt_meta_data_FormWindow[] = {
        0,       // signalCount
 
  // slots: name, argc, parameters, tag, flags, initial metatype offsets
-       1,    0,   26,    2, 0x08,    1 /* Private */,
-       3,    0,   27,    2, 0x08,    2 /* Private */,
+       1,    0,   44,    2, 0x08,    1 /* Private */,
+       3,    0,   45,    2, 0x08,    2 /* Private */,
+       4,    0,   46,    2, 0x08,    3 /* Private */,
+       5,    0,   47,    2, 0x08,    4 /* Private */,
+       6,    0,   48,    2, 0x08,    5 /* Private */,
 
  // slots: parameters
+    QMetaType::Void,
+    QMetaType::Void,
+    QMetaType::Void,
     QMetaType::Void,
     QMetaType::Void,
 
@@ -86,6 +101,12 @@ Q_CONSTINIT const QMetaObject FormWindow::staticMetaObject = { {
         // method 'simular'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
         // method 'limpar'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        // method 'onTipoDeclinioChanged'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        // method 'salvarGraficoPNG'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        // method 'exportarGraficoPDF'
         QtPrivate::TypeAndForceComplete<void, std::false_type>
     >,
     nullptr
@@ -99,6 +120,9 @@ void FormWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
         switch (_id) {
         case 0: _t->simular(); break;
         case 1: _t->limpar(); break;
+        case 2: _t->onTipoDeclinioChanged(); break;
+        case 3: _t->salvarGraficoPNG(); break;
+        case 4: _t->exportarGraficoPDF(); break;
         default: ;
         }
     }
@@ -124,13 +148,13 @@ int FormWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 2)
+        if (_id < 5)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 2;
+        _id -= 5;
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 2)
+        if (_id < 5)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 2;
+        _id -= 5;
     }
     return _id;
 }
