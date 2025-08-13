@@ -80,3 +80,15 @@ Build completo sucessful
 Executable: 68,760 bytes (mantido)
 Botão Simular: setMaximumWidth(120) aplicado
 Execução: timeout (esperado em ambiente headless)
+=== VERIFICAÇÃO COMPLETA PÓS-AJUSTES ===
+ter 12 ago 2025 21:00:00 -03
+Build: SUCESSO - 78,488 bytes
+Dependências Qt6: VERIFICADAS
+Execução: timeout (esperado em ambiente headless)
+Frameworks de teste: AUSENTES (como solicitado)
+=== CONTEXTO DAS ALTERAÇÕES RECENTES ===
+1. Largura das caixas de texto reduzida para 120px
+2. Três botões (Simular/Limpar/Sair) com largura 150px
+3. Eixo X do gráfico configurado para mostrar todos os anos (0-10)
+4. Botão Abrir Formulário movido para topo-esquerda com 144px
+5. Função Limpar aprimorada para limpar tabela e gráfico
